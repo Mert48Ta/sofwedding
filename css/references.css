@@ -1,0 +1,250 @@
+/* Referanslar Sayfası Stilleri */
+
+/* Sayfa Giriş Metni */
+.page-intro {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/slay/slay6.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  margin-top: 100px;
+}
+
+.page-intro h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.page-intro p {
+  
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Referanslar Bölümü */
+.references-section {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.references-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Referans Kartları */
+.reference-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.reference-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.reference-card::before {
+  content: '"';
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  font-size: 4rem;
+  color: #ef6d6d;
+  font-family: serif;
+  line-height: 1;
+}
+
+.reference-content {
+  margin-bottom: 25px;
+}
+
+.stars {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.stars i {
+  color: #ffd700;
+  font-size: 1.2rem;
+}
+
+.reference-content p {
+  
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+  font-style: italic;
+  margin: 0;
+}
+
+.reference-author {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.author-info h4 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.author-info span {
+  
+  color: #ef6d6d;
+  font-size: 0.9rem;
+}
+
+.reference-date {
+  background: #ef6d6d;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* İstatistikler Bölümü */
+.stats-section {
+  padding: 80px 0;
+  background: #333;
+  color: #fff;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 20px;
+}
+
+.stat-number {
+  font-size: 3rem;
+  color: #ef6d6d;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.stat-label {
+  
+  font-size: 1.1rem;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Mobil Responsive */
+@media (max-width: 768px) {
+  .page-intro {
+    height: 40vh;
+    padding: 0 20px;
+  }
+
+  .page-intro h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .page-intro p {
+    font-size: 1rem;
+  }
+
+  .references-section {
+    padding: 50px 0;
+  }
+
+  .references-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 15px;
+  }
+
+  .reference-card {
+    padding: 20px;
+  }
+
+  .reference-card::before {
+    font-size: 3rem;
+    top: -5px;
+    left: 15px;
+  }
+
+  .reference-content p {
+    font-size: 0.9rem;
+  }
+
+  .reference-author {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .stats-section {
+    padding: 50px 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 0 15px;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+  }
+
+  .stat-label {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .references-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .reference-card {
+    padding: 15px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .stat-label {
+    font-size: 0.9rem;
+  }
+}
+

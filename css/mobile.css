@@ -1,0 +1,339 @@
+/* ============================= */
+/* 📱 Tablet Görünümleri (769px - 1024px) */
+/* ============================= */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .language-switcher {
+    top: 25px;
+    right: 25px;
+    z-index: 1002 !important;
+  }
+
+  .projects-grid,
+  .video-grid,
+  .references-grid,
+  .values-grid,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+  }
+
+  .card-box .row-box {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .card-box .card-section {
+    width: 45%;
+    max-width: 280px;
+    height: 300px;
+  }
+}
+
+/* ============================= */
+/* 📱 Mobil Görünümler (0px - 933px) */
+/* ============================= */
+@media (max-width: 933px) {
+  html {
+    scroll-behavior: smooth;
+    height: 100% !important;
+  }
+
+  /* Navbar */
+  .hamburger {
+    display: flex !important;
+    z-index: 1002;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .hamburger:hover { background: rgba(255, 255, 255, 0.2); }
+  .hamburger:active { transform: scale(0.95); }
+  .hamburger-line {
+    background: #fff !important;
+    height: 3px !important;
+    width: 100% !important;
+  }
+
+  .navbar {
+    height: 80px !important;
+    border-bottom: 2px solid #ef6d6d;
+  }
+  .navbar ul {
+    position: fixed;
+    top: 80px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 80px);
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 50px;
+    gap: 40px;
+    transition: left 0.3s ease;
+    z-index: 999;
+  }
+  .navbar ul.active { left: 0; }
+
+  .navbar ul li a {
+    font-size: 1.2rem;
+    padding: 15px 30px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  .navbar ul li a:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .language-switcher {
+    top: 90px !important;
+    right: 15px !important;
+    z-index: 1002 !important;
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  /* Header */
+  .main-header {
+    background: center / cover no-repeat fixed;
+    position: relative;
+    transition: all 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+    height: 60vh !important;
+    margin-top: 0;
+    padding: 0;
+  }
+  
+  .slider {
+    margin-top: 0 !important;
+    padding: 0;
+  }
+  .main-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  .main-header .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    height: 100%;
+    text-align: center;
+    z-index: 3;
+    position: relative;
+  }
+  
+  .main-header .content h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    margin-bottom: 1rem;
+  }
+
+  /* Card Box */
+  .card-box {
+    padding: 50px 10px;
+    background: #000;
+  }
+  .card-box .row-box {
+    flex-direction: column !important;
+    gap: 20px;
+    align-items: center;
+  }
+  .card-box .card-section {
+    height: 280px;
+    width: 100%;
+    max-width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .card-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.1);
+  }
+  .card-section .card-image {
+    height: 60%;
+    overflow: hidden;
+    display: block !important;
+    visibility: visible !important;
+  }
+  .card-section .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .card-section:hover .card-image img {
+    transform: scale(1.05);
+  }
+  .card-section .card-info {
+    height: 40%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .card-section .card-info h2 {
+    font-size: 1.1rem;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  /* Modern Footer Responsive */
+  .main-footer {
+    padding: 40px 0 20px;
+  }
+  
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  .footer-links {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .footer-logo {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .footer-brand h3 {
+    font-size: 1.3rem;
+  }
+  
+  .footer-brand p {
+    font-size: 0.85rem;
+  }
+  
+  .footer-section h4 {
+    font-size: 1rem;
+  }
+  
+  .footer-section ul li a {
+    font-size: 0.85rem;
+  }
+  
+  .contact-item {
+    font-size: 0.85rem;
+  }
+  
+  .social-links a {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .social-links a i {
+    font-size: 1.1rem;
+  }
+  
+  .footer-bottom {
+    padding-top: 20px;
+    margin-top: 30px;
+    font-size: 0.8rem;
+  }
+}
+
+/* ============================= */
+/* 📱 Küçük Ekranlar (480px ve altı) */
+/* ============================= */
+@media (max-width: 480px) {
+  .language-switcher {
+    top: 85px;
+    right: 10px;
+    padding: 2px;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(15px);
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 1002 !important;
+  }
+  .lang-btn { padding: 4px 8px; font-size: 10px; }
+
+  .navbar { height: 70px !important; }
+  .navbar img { height: 50px !important; }
+
+  .page-intro,
+  .hero-banner {
+    height: 45vh;
+    padding: 0 15px;
+  }
+  .banner-content h1,
+  .page-intro h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+  }
+
+  .about-preview,
+  .testimonials,
+  .projects-section,
+  .references-section,
+  .contact-info-section,
+  .contact-form-section,
+  .values-section,
+  .stats-section {
+    padding: 30px 0;
+  }
+
+  .card-box {
+    padding: 30px 5px;
+  }
+  .card-box .card-section {
+    height: 250px;
+    max-width: 280px;
+    border-radius: 12px;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .card-section .card-info h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  .stat-number { font-size: 1.5rem; }
+  .stat-label { font-size: 0.8rem; }
+}
